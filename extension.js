@@ -1,9 +1,9 @@
 ({
   name: "KB Chain OLED",
   description: "KB Chain OLED 128x64 (SSD1306 / SH1106) for KidBright32",
-  author: "Ported for microBlock IDE from Gravitech KB Chain OLED",
+  author: "bobby ce ksu",
   category: "Display",
-  version: "1.0.0",
+  version: "1.0.1",
   icon: "/static/icon.png",
   color: "#00A090",
   blocks: [
