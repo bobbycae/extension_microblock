@@ -1,6 +1,6 @@
 ({
   name: "KB Chain OLED",
-  description: "KB Chain OLED 128x64 (SSD1306 / SH1106) for KidBright32",
+  description: "KB Chain OLED for KidBright32",
   author: "bobby ce ksu",
   category: "Display",
   version: "1.0.1",
